@@ -134,7 +134,9 @@ For AI: ANTHROPIC_API_KEY, OPENAI_API_KEY, GEMINI_API_KEY, or OLLAMA_BASE_URL (s
 
 ## Application Name
 
+
 This starter uses "Application Name" as a placeholder throughout the UI and metadata. Replace it with the user's desired application name in the following locations:
+
 
 ### UI Components
 - `src/components/Header.tsx` — app name displayed in the header
